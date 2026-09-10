@@ -1,19 +1,14 @@
-### Hi, I'm Eden 👋 — AI-native product builder
+### Hi, I'm Eden 👋
 
-I take products from idea to production, end-to-end. I work AI-native — orchestrating
-agents (Claude Code, MCP) against structured specs and verifying the output — to ship
-fast without cutting corners on security, performance, or UX. Based in Tirana 🇦🇱 (CET),
-MSc in Computer Science, C1 English, remote.
-
-**What I build**
-- 💸 **[Dhuro për PD](https://dhuro.pd.al?utm_source=github&utm_medium=profile&utm_campaign=portfolio_readme)** — donation/payments platform: payment-gateway, KYC identity
-  verification & eSignature integrations (real money + compliance).
-- 📱 **[Pixel Habit Tracker](https://play.google.com/store/apps/details?id=com.pixel.al.pixelhabittracker&utm_source=github&utm_medium=profile&utm_campaign=portfolio_readme)** — native Kotlin Android app on Google Play (1,000+ installs).
-- 📊 **[Pixel Tracker](https://tracker.pixel.al?utm_source=github&utm_medium=profile&utm_campaign=portfolio_readme)** — full-stack analytics of ~200 public figures (Node/React/Vue/Firestore + Azure AI).
-- 🧰 **[Pixel PDF](https://pdf.pixel.al?utm_source=github&utm_medium=profile&utm_campaign=portfolio_readme)** — browser PDF toolkit · **vibe-log** — open-source dev-logging CLI · **serpapi-kotlin-demo** — Kotlin API-integration sample + tutorial.
+**What I've built in public**
+- **[ExpressiveUI](https://github.com/edenkollcinaku/ExpressiveUI/)** - a Swift library of Material 3 Expressive components.
+- **[Pixel Habit Tracker](https://play.google.com/store/apps/details?id=com.pixel.al.pixelhabittracker&utm_source=github&utm_medium=profile&utm_campaign=portfolio_readme)** — native Kotlin Android app on Google Play (1,000+ installs).
+- **[Pixel Budget Tracker](https://play.google.com/store/apps/details?id=com.pixel.al.pixelbudgettracker&utm_source=github&utm_medium=profile&utm_campaign=portfolio_readme)** — native Kotlin Android app on Google Play, sibling to Pixel Habit Tracker.
+- **[Pixel Tracker](https://tracker.pixel.al?utm_source=github&utm_medium=profile&utm_campaign=portfolio_readme)** — full-stack analytics of ~200 public figures (Node/React/Vue/Firestore + Azure AI).
 
 **Stack:** JavaScript · Node.js · Vue · React · PostgreSQL · Kotlin · Python · C# ·
 Firestore · Claude Code / agentic workflows · MCP · Google Cloud · Azure
 
-**Open to** remote Solutions / Forward-Deployed / Developer Advocate / Full-Stack roles at
-AI & dev-tool companies. → [pixel.al](https://pixel.al?utm_source=github&utm_medium=profile&utm_campaign=portfolio_readme) · kollcinakueden@gmail.com
+→ [pixel.al](https://pixel.al?utm_source=github&utm_medium=profile&utm_campaign=portfolio_readme) · kollcinakueden@gmail.com
+
+<a href="https://www.buymeacoffee.com/pixel.al"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=pixel.al&button_colour=FFDD00&font_colour=000000&font_family=Inter&outline_colour=000000&coffee_colour=ffffff" alt="Buy me a coffee" height="40" /></a>
