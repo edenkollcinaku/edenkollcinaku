@@ -3,6 +3,7 @@
 **What I've built in public**
 - **[ExpressiveUI](https://github.com/edenkollcinaku/ExpressiveUI/)** - a Swift library of Material 3 Expressive components.
 - **[Pixel Habit Tracker](https://play.google.com/store/apps/details?id=com.pixel.al.pixelhabittracker&utm_source=github&utm_medium=profile&utm_campaign=portfolio_readme)** — native Kotlin Android app on Google Play (1,000+ installs).
+- **[Pixel Habit Tracker](https://apps.apple.com/app/pixel-habit-tracker/id6809832034)** — native Swift iOS app on App Store fully supporting Material 3 Expressive.
 - **[Pixel Budget Tracker](https://play.google.com/store/apps/details?id=com.pixel.al.pixelbudgettracker&utm_source=github&utm_medium=profile&utm_campaign=portfolio_readme)** — native Kotlin Android app on Google Play, sibling to Pixel Habit Tracker.
 - **[Pixel Tracker](https://tracker.pixel.al?utm_source=github&utm_medium=profile&utm_campaign=portfolio_readme)** — full-stack analytics of ~200 public figures (Node/React/Vue/Firestore + Azure AI).
 
